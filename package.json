@@ -12,7 +12,9 @@
     "test": "vitest run",
     "typecheck": "tsc -p packages/shared && tsc -p packages/api && tsc -p packages/app",
     "build": "npm run typecheck && npm run build -w @skytrace/app",
-    "deploy": "npm run build && npm run deploy -w @skytrace/api"
+    "deploy": "npm run build && npm run deploy -w @skytrace/api",
+    "eval:fetch": "tsx eval/fetch.ts",
+    "eval": "tsx eval/run.ts"
   },
   "devDependencies": {
     "@types/node": "^26.6.10",
